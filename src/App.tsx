@@ -44,8 +44,8 @@ function App() {
       </header>
 
       <section className="hero" id="inicio">
-        <video className="hero-video" autoPlay muted loop playsInline poster="/Barbeiro1.jpeg" aria-label="Barbeiro trabalhando">
-          <source src="/Videobarbeiro.mp4" type="video/mp4" />
+        <video className="hero-video" autoPlay muted loop playsInline poster={`${import.meta.env.BASE_URL}Barbeiro1.jpeg`} aria-label="Barbeiro trabalhando">
+          <source src={`${import.meta.env.BASE_URL}Videobarbeiro.mp4`} type="video/mp4" />
         </video>
         <div className="hero-shade" />
         <div className="smoke smoke-one" /><div className="smoke smoke-two" />
@@ -65,17 +65,17 @@ function App() {
       </section>
 
       <section className="film-strip" aria-label="O ofício da barbearia">
-        <figure className="film-frame film-frame-featured"><img src="/Fivecon.jpeg" alt="Detalhe da barbearia Casa Firme" /><figcaption>01 — A CASA, EM DETALHE</figcaption></figure>
+        <figure className="film-frame film-frame-featured"><img src={`${import.meta.env.BASE_URL}Fivecon.jpeg`} alt="Detalhe da barbearia Casa Firme" /><figcaption>01 — A CASA, EM DETALHE</figcaption></figure>
         <div className="film-quote"><span>UM OFÍCIO ANTIGO.</span><strong>Feito à mão.<br /><em>Feito com tempo.</em></strong><span>SÃO PAULO · 1924</span></div>
-        <figure className="film-frame"><img src="/Barbeiro2.jpeg" alt="Barbeiro em seu ofício" /><figcaption>02 — O TRABALHO CONTINUA</figcaption></figure>
+        <figure className="film-frame"><img src={`${import.meta.env.BASE_URL}Barbeiro2.jpeg`} alt="Barbeiro em seu ofício" /><figcaption>02 — O TRABALHO CONTINUA</figcaption></figure>
       </section>
 
       <section className="barbers" id="equipe">
         <div className="section-label"><span>02 / QUEM FAZ</span><span>MESTRES DO OFÍCIO</span></div>
         <div className="barbers-heading"><h2>Boas mãos.<br /><em>Boa conversa.</em></h2><p>Gente de verdade, com anos de cadeira e gosto pelo que faz. O resto a gente conversa enquanto a toalha esquenta.</p></div>
         <div className="barber-grid">
-          <article className="barber-card"><div className="portrait"><img src="/Barbeiro1.jpeg" alt="Retrato de Augusto, barbeiro" /><span>NA CASA DESDE 2012</span></div><div className="barber-meta"><h3>Augusto Lima</h3><p>Especialista em corte clássico</p><span>01 — MESTRE BARBEIRO</span></div></article>
-          <article className="barber-card"><div className="portrait"><img src="/Barbeiro2.jpeg" alt="Retrato de Bento, barbeiro" /><span>NA CASA DESDE 2016</span></div><div className="barber-meta"><h3>Bento Rocha</h3><p>Especialista em barba & navalha</p><span>02 — MESTRE BARBEIRO</span></div></article>
+          <article className="barber-card"><div className="portrait"><img src={`${import.meta.env.BASE_URL}Barbeiro1.jpeg`} alt="Retrato de Augusto, barbeiro" /><span>NA CASA DESDE 2012</span></div><div className="barber-meta"><h3>Augusto Lima</h3><p>Especialista em corte clássico</p><span>01 — MESTRE BARBEIRO</span></div></article>
+          <article className="barber-card"><div className="portrait"><img src={`${import.meta.env.BASE_URL}Barbeiro2.jpeg`} alt="Retrato de Bento, barbeiro" /><span>NA CASA DESDE 2016</span></div><div className="barber-meta"><h3>Bento Rocha</h3><p>Especialista em barba & navalha</p><span>02 — MESTRE BARBEIRO</span></div></article>
         </div>
       </section>
 
